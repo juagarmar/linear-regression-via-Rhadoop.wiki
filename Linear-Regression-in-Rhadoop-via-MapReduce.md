@@ -77,7 +77,7 @@ Solution
 
 ___
 
-[Juan Garcia | Linkedin] (https://www.linkedin.com/in/juagarmar/)
+[Juan Garcia | Linkedin](https://www.linkedin.com/in/juagarmar/)
 
 
 
