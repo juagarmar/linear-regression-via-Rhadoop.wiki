@@ -75,6 +75,10 @@ Solution
 `beta<-solve(XtX, Xty)`  
 `beta`
 
+___
+
+[Juan Garcia | Linkedin] (https://www.linkedin.com/in/juagarmar/)
+
 
 
 
