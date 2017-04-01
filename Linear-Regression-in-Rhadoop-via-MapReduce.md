@@ -57,7 +57,7 @@ Calculate t(X)*X
 `mapreduce(`  
 `input=X1,`  
 `map=mapper,`  
-`reduce=reducer,`
+`reduce=reducer,`  
 `combine=T)))[[1]]`
 
 Calculate t(X)*Y
@@ -67,7 +67,7 @@ Calculate t(X)*Y
 `mapreduce(`  
 `input=X1,`  
 `map=mapper2,`  
-`reduce=reducer,`
+`reduce=reducer,`  
 `combine=T)))[[1]]`
 
 Solution
